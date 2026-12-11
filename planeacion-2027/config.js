@@ -1,3 +1,2 @@
-// Reemplazar el valor vacío por la URL /exec del despliegue de Apps Script.
-// No poner claves, datos personales ni el ID del spreadsheet en este archivo público.
-window.LAMA_ENDPOINT = "";
+// Endpoint público de recepción. No contiene credenciales ni datos personales.
+window.LAMA_ENDPOINT = "https://script.google.com/macros/s/AKfycbwMF6bBpaXieUCwF2zAPpBrd4UUivgjcXwLzdV67F1qgszMyaAO4tzkgtV6N5lg3T5D/exec";
